@@ -1,0 +1,5 @@
+{
+  "name": "DuckSheet Infinite",
+  "description": "A high-performance, infinite-scroll spreadsheet powered by DuckDB Wasm. Features sparse storage, virtualized rendering, and SQL-based cell management.",
+  "requestFramePermissions": []
+}
